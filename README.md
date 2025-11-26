@@ -1,2 +1,2 @@
 # Android-Simple-Arithmetic-Kotlin
-Kotlin ile geliştirilen, kullanıcıdan alınan iki sayı üzerinde dört işlem (toplama, çıkarma, çarpma, bölme) gerçekleştiren temel Android uygulaması. Veri girişi (EditText) yönetimi ve buton tıklama olayları (Event Handling) pratiği için hazırlanmıştır.
+Bu uygulama, Android programlamaya giriş aşamasında veri alma (Input) ve mantıksal işlem (Logic) yapılarını kavramak amacıyla geliştirilmiştir. Yerel emülatör ortamında çalışacak şekilde tasarlanmıştır.
